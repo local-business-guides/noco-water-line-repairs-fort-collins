@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/sitemap.xml
