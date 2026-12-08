@@ -12,8 +12,8 @@
 - Plumber
 
 ## Guides
-- [Water line Repair Fort Collins for Your Property](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/water-line-repair-fort-collins/): Water line Repair Fort Collins with line locating and testing for a clearer repair plan. Contact Noco Water Line Repairs to discuss your property and next ste
 - [Water line Repair for Northern Colorado Properties](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/water-line-repair/): Water line Repair in Loveland and Northern Colorado, with locating and testing to help identify the work needed. Call Noco Water Line Repairs today.
+- [Water line Repair Fort Collins for Your Property](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/water-line-repair-fort-collins/): Water line Repair Fort Collins with line locating and testing for a clearer repair plan. Contact Noco Water Line Repairs to discuss your property and next ste
 - [Water line replacement Fort Collins](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/water-line-replacement-fort-collins/): Plan water line replacement in Fort Collins with clear repair and locating guidance for your property. Call Noco Water Line Repairs to discuss next steps.
 - [Sewer Repair in Fort Collins](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/sewer-repair/): Get practical guidance for Sewer Repair in Fort Collins, with plumbing help from a local Northern Colorado company. Call Noco Water Line Repairs today.
 - [Sewer Replacement Planning in Fort Collins](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/sewer-replacement/): Sewer Replacement in Fort Collins: get clear line-location guidance for your property from Noco Water Line Repairs. Call today to discuss the job.
@@ -23,6 +23,9 @@
 - [Water Heater Replacement in Fort Collins](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/water-heater-replacement/): Water Heater Replacement in Fort Collins: get practical advice for your home's plumbing before planning the work. Call Noco Water Line Repairs today.
 - [Water heater Repair in Fort Collins](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/water-heater-repair/): Water heater Repair in Fort Collins: get help sorting the cause and a sensible next step. Call Noco Water Line Repairs to discuss the issue.
 
+## Newsroom
+- [Fort Collins Property Owners Can Learn About Water Line Repair in New Materials](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/news/2026-12-08-fort-collins-property-owners-can-learn-about-water/): Noco Water Line Repairs released a guide, video, podcast episode, audio version and website article about water line repair. (2026-12-08)
+
 ## Pages
 - [Water Line Repair in Fort Collins, Colorado](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/): Get help locating and repairing water line problems for homes and properties in Fort Collins. Call +1970-292-7425.
 - [About Noco Water Line Repairs](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/about/): About Noco Water Line Repairs, Fort Collins.
@@ -30,4 +33,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/news/rss.xml)
 - [Main resource site](https://noco-water-line-repairs.localwebsites.chatgpt.site)
