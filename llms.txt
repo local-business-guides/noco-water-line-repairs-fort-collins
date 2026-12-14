@@ -12,11 +12,11 @@
 - Plumber
 
 ## Guides
-- [Sewer Repair in Fort Collins](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/sewer-repair/): Get practical guidance for Sewer Repair in Fort Collins, with plumbing help from a local Northern Colorado company. Call Noco Water Line Repairs today.
+- [Sewer Replacement Planning in Fort Collins](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/sewer-replacement/): Sewer Replacement in Fort Collins: get clear line-location guidance for your property from Noco Water Line Repairs. Call today to discuss the job.
 - [Water line Repair Fort Collins for Your Property](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/water-line-repair-fort-collins/): Water line Repair Fort Collins with line locating and testing for a clearer repair plan. Contact Noco Water Line Repairs to discuss your property and next ste
 - [Water line Repair for Northern Colorado Properties](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/water-line-repair/): Water line Repair in Loveland and Northern Colorado, with locating and testing to help identify the work needed. Call Noco Water Line Repairs today.
 - [Water line replacement Fort Collins](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/water-line-replacement-fort-collins/): Plan water line replacement in Fort Collins with clear repair and locating guidance for your property. Call Noco Water Line Repairs to discuss next steps.
-- [Sewer Replacement Planning in Fort Collins](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/sewer-replacement/): Sewer Replacement in Fort Collins: get clear line-location guidance for your property from Noco Water Line Repairs. Call today to discuss the job.
+- [Sewer Repair in Fort Collins](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/sewer-repair/): Get practical guidance for Sewer Repair in Fort Collins, with plumbing help from a local Northern Colorado company. Call Noco Water Line Repairs today.
 - [Pipe lining Fort Collins: Questions to Ask First](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/pipe-lining-fort-collins/): Pipe lining Fort Collins: understand the line and your options with local water-line guidance from Noco Water Line Repairs. Call to discuss your property.
 - [Sewer Pipe Lining: Questions to Ask in Fort Collins](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/sewer-pipe-lining/): Sewer pipe lining questions in Fort Collins? Learn what to ask, what to prepare, and how Noco Water Line Repairs can help assess your water line. Call today.
 - [Trenchless Pipe Repair for Fort Collins Properties](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/trenchless-pipe-repair/): Considering trenchless pipe repair in Fort Collins? Get practical questions to ask and learn how Noco Water Line Repairs can help assess your line. Call today
@@ -24,6 +24,7 @@
 - [Water heater Repair in Fort Collins](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/water-heater-repair/): Water heater Repair in Fort Collins: get help sorting the cause and a sensible next step. Call Noco Water Line Repairs to discuss the issue.
 
 ## Newsroom
+- [Sewer Replacement Guide Joins Noco's Video and Podcast for Fort Collins Readers](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/news/2026-12-14-sewer-replacement-guide-joins-noco-s-video-and/): Noco Water Line Repairs released a sewer replacement guide, website article, YouTube video, podcast episode and SoundCloud audio version. (2026-12-14)
 - [New Sewer Repair Guide Gives Fort Collins Residents a Place to Start](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/news/2026-12-13-new-sewer-repair-guide-gives-fort-collins/): Noco Water Line Repairs has released a Sewer Repair guide, website article, YouTube video, podcast episode and SoundCloud audio. (2026-12-13)
 - [New Water Line Replacement Materials Give Fort Collins Owners a Place to Start](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/news/2026-12-09-new-water-line-replacement-materials-give-fort/): Noco Water Line Repairs has shared a guide, article, video, podcast episode and audio version about water line replacement in Fort Collins. (2026-12-09)
 - [Fort Collins Property Owners Can Learn About Water Line Repair in New Materials](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/news/2026-12-08-fort-collins-property-owners-can-learn-about-water/): Noco Water Line Repairs released a guide, video, podcast episode, audio version and website article about water line repair. (2026-12-08)
@@ -36,4 +37,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/noco-water-line-repairs-fort-collins/news/rss.xml)
-- [Main resource site](https://noco-water-line-repairs.localwebsites.chatgpt.site/contact/)
+- [Main resource site](https://noco-water-line-repairs.localwebsites.chatgpt.site)
